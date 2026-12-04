@@ -1,0 +1,4 @@
+9557b1008ebfe4d0cc958c1903be2b4a294f1db1e7d139d980aadf2a62e37684  Workbench_1.0.0_aarch64.dmg
+7dfbc609722dccc1dc11ede3d2a153c127437492cc87335c0a54df658c3d8797  Workbench_1.0.0_amd64.AppImage
+a71ec18a38f9ece51d5a710769fc901abff01d6769bc9c4c281b4f002c10dd12  Workbench_1.0.0_amd64.deb
+60c40eace70a6bf6d7bf2ab0ada9b9f8b4a231b8d2d692f6664ce0e5de9c384f  Workbench_1.0.0_x64-setup.exe
